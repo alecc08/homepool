@@ -1,8 +1,8 @@
-fastapi==0.165.0
+fastapi==0.165.2
 uvicorn[standard]==0.55.0
 sqlmodel==0.0.50
 psycopg[binary]==3.3.9
-passlib==1.9.5
+passlib==1.9.6
 email-validator==2.4.0
 itsdangerous==2.2.0
 slowapi==0.1.10
