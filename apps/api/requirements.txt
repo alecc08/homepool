@@ -1,4 +1,4 @@
-fastapi==0.170.1
+fastapi==0.170.2
 uvicorn[standard]==0.58.0
 sqlmodel==0.0.56
 psycopg[binary]==3.3.11
